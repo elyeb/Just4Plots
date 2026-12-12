@@ -1,4 +1,110 @@
 Est. Arrival,Actual Depart,Scheduled Depart,Arriving,Departing,Vessel,Date
+15:38,15:20,15:20,Shaw,Lopez,Sealth,12/12/2026
+15:37,15:22,15:20,Vashon,Fauntleroy,Issaquah,12/12/2026
+15:35,15:14,15:10,Edmonds,Kingston,Spokane,12/12/2026
+15:22,15:11,15:10,Vashon,Southworth,Kittitas,12/12/2026
+15:07,14:50,14:45,Fauntleroy,Vashon,Issaquah,12/12/2026
+15:12,14:45,14:45,Port Townsend,Keystone,Salish,12/12/2026
+14:56,14:45,14:45,Southworth,Vashon,Kittitas,12/12/2026
+15:14,14:30,14:30,Lopez,Friday Harbor,Sealth,12/12/2026
+14:46,14:25,14:25,Kingston,Edmonds,Spokane,12/12/2026
+14:43,14:30,14:25,Vashon,Southworth,Issaquah,12/12/2026
+14:38,14:23,14:20,Vashon,Fauntleroy,Kittitas,12/12/2026
+14:17,14:06,14:05,Southworth,Vashon,Issaquah,12/12/2026
+14:26,14:00,14:00,Keystone,Port Townsend,Salish,12/12/2026
+14:12,13:55,13:50,Fauntleroy,Vashon,Kittitas,12/12/2026
+13:55,13:41,13:40,Vashon,Fauntleroy,Issaquah,12/12/2026
+14:45,13:35,13:35,Friday Harbor,Anacortes,Samish,12/12/2026
+13:54,13:30,13:30,Edmonds,Kingston,Spokane,12/12/2026
+14:35,13:37,13:30,Colman,Bremerton,Chimacum,12/12/2026
+14:31,13:31,13:30,Bremerton,Colman,Kaleetan,12/12/2026
+13:31,13:16,13:15,Fauntleroy,Vashon,Issaquah,12/12/2026
+13:43,13:15,13:15,Port Townsend,Keystone,Salish,12/12/2026
+13:33,13:17,13:15,Vashon,Fauntleroy,Kittitas,12/12/2026
+13:05,12:51,12:50,Vashon,Fauntleroy,Issaquah,12/12/2026
+13:05,12:43,12:40,Kingston,Edmonds,Spokane,12/12/2026
+13:02,12:48,12:40,Fauntleroy,Vashon,Kittitas,12/12/2026
+12:56,12:30,12:30,Keystone,Port Townsend,Salish,12/12/2026
+13:04,12:19,12:20,Anacortes,Lopez,Samish,12/12/2026
+13:22,12:24,12:20,Bremerton,Colman,Chimacum,12/12/2026
+12:40,12:27,12:20,Vashon,Southworth,Kittitas,12/12/2026
+13:17,12:22,12:20,Colman,Bremerton,Kaleetan,12/12/2026
+12:37,12:17,12:15,Fauntleroy,Vashon,Issaquah,12/12/2026
+12:19,12:06,12:00,Southworth,Vashon,Kittitas,12/12/2026
+12:22,11:59,11:55,Edmonds,Kingston,Spokane,12/12/2026
+12:09,11:56,11:55,Vashon,Southworth,Issaquah,12/12/2026
+12:09,11:50,11:50,Lopez,Orcas,Samish,12/12/2026
+12:15,11:48,11:45,Port Townsend,Keystone,Salish,12/12/2026
+11:48,11:36,11:35,Southworth,Vashon,Issaquah,12/12/2026
+11:58,11:43,11:35,Vashon,Fauntleroy,Kittitas,12/12/2026
+11:28,11:13,11:10,Vashon,Fauntleroy,Issaquah,12/12/2026
+12:09,11:13,11:10,Colman,Bremerton,Chimacum,12/12/2026
+11:29,11:14,11:10,Fauntleroy,Vashon,Kittitas,12/12/2026
+12:10,11:10,11:10,Bremerton,Colman,Kaleetan,12/12/2026
+11:36,11:14,11:05,Kingston,Edmonds,Spokane,12/12/2026
+11:17,11:00,11:00,Orcas,Lopez,Samish,12/12/2026
+11:30,11:00,11:00,Keystone,Port Townsend,Salish,12/12/2026
+11:06,10:54,10:50,Vashon,Southworth,Kittitas,12/12/2026
+11:01,10:43,10:40,Fauntleroy,Vashon,Issaquah,12/12/2026
+11:02,10:30,10:30,Friday Harbor,Lopez,Sealth,12/12/2026
+10:44,10:32,10:30,Southworth,Vashon,Kittitas,12/12/2026
+10:51,10:22,10:20,Edmonds,Kingston,Spokane,12/12/2026
+10:34,10:22,10:20,Vashon,Southworth,Issaquah,12/12/2026
+10:44,10:16,10:15,Port Townsend,Keystone,Salish,12/12/2026
+10:46,10:06,10:05,Lopez,Anacortes,Samish,12/12/2026
+10:23,10:08,10:05,Vashon,Fauntleroy,Kittitas,12/12/2026
+10:22,10:00,10:00,Lopez,Shaw,Sealth,12/12/2026
+11:00,10:03,10:00,Bremerton,Colman,Chimacum,12/12/2026
+10:48,09:52,09:50,Colman,Bremerton,Kaleetan,12/12/2026
+09:51,09:45,09:45,Shaw,Orcas,Sealth,12/12/2026
+10:12,09:46,09:45,Southworth,Fauntleroy,Issaquah,12/12/2026
+10:01,09:36,09:35,Kingston,Edmonds,Spokane,12/12/2026
+09:56,09:43,09:35,Fauntleroy,Vashon,Kittitas,12/12/2026
+09:59,09:33,09:30,Keystone,Port Townsend,Salish,12/12/2026
+09:35,09:21,09:20,Fauntleroy,Vashon,Issaquah,12/12/2026
+09:34,09:17,09:15,Vashon,Southworth,Kittitas,12/12/2026
+09:40,08:55,08:55,Anacortes,Lopez,Samish,12/12/2026
+09:08,08:56,08:55,Southworth,Vashon,Kittitas,12/12/2026
+09:21,08:45,08:45,Orcas,Friday Harbor,Sealth,12/12/2026
+09:11,08:45,08:45,Port Townsend,Keystone,Salish,12/12/2026
+09:51,08:54,08:45,Colman,Bremerton,Chimacum,12/12/2026
+09:03,08:41,08:40,Edmonds,Kingston,Spokane,12/12/2026
+09:39,08:39,08:35,Bremerton,Colman,Kaleetan,12/12/2026
+08:47,08:33,08:30,Vashon,Fauntleroy,Kittitas,12/12/2026
+08:44,08:10,08:10,Lopez,Friday Harbor,Samish,12/12/2026
+08:27,08:00,08:00,Keystone,Port Townsend,Salish,12/12/2026
+08:17,07:56,07:55,Kingston,Edmonds,Spokane,12/12/2026
+08:10,07:55,07:55,Fauntleroy,Vashon,Kittitas,12/12/2026
+08:22,07:39,07:40,Friday Harbor,Orcas,Sealth,12/12/2026
+08:44,07:37,07:35,Bremerton,Colman,Chimacum,12/12/2026
+07:47,07:35,07:35,Vashon,Southworth,Kittitas,12/12/2026
+07:29,07:21,07:20,Orcas,Shaw,Sealth,12/12/2026
+08:21,07:22,07:20,Colman,Bremerton,Kaleetan,12/12/2026
+07:41,07:15,07:15,Port Townsend,Keystone,Salish,12/12/2026
+07:26,07:15,07:15,Southworth,Vashon,Kittitas,12/12/2026
+07:45,07:13,07:10,Friday Harbor,Lopez,Samish,12/12/2026
+07:23,07:02,07:00,Edmonds,Kingston,Spokane,12/12/2026
+07:18,06:50,06:50,Shaw,Lopez,Sealth,12/12/2026
+07:06,06:51,06:50,Vashon,Fauntleroy,Kittitas,12/12/2026
+06:57,06:30,06:30,Keystone,Port Townsend,Salish,12/12/2026
+07:21,06:22,06:20,Colman,Bremerton,Chimacum,12/12/2026
+06:33,06:20,06:20,Fauntleroy,Vashon,Kittitas,12/12/2026
+07:08,06:26,06:15,Lopez,Anacortes,Samish,12/12/2026
+06:41,06:05,06:05,Lopez,Friday Harbor,Sealth,12/12/2026
+07:02,06:06,06:05,Bremerton,Colman,Kaleetan,12/12/2026
+06:13,06:00,06:00,Vashon,Southworth,Kittitas,12/12/2026
+05:47,05:35,05:35,Southworth,Vashon,Kittitas,12/12/2026
+05:29,05:11,05:10,Vashon,Fauntleroy,Kittitas,12/12/2026
+05:52,04:52,04:50,Colman,Bremerton,Kaleetan,12/12/2026
+04:54,04:40,04:40,Fauntleroy,Vashon,Kittitas,12/12/2026
+04:32,04:21,04:20,Vashon,Southworth,Kittitas,12/12/2026
+01:41,01:30,01:30,Southworth,Vashon,Kittitas,12/12/2026
+01:21,01:06,01:05,Vashon,Fauntleroy,Kittitas,12/12/2026
+01:47,00:51,00:50,Bremerton,Colman,Chimacum,12/12/2026
+00:54,00:35,00:35,Fauntleroy,Southworth,Kittitas,12/12/2026
+00:27,00:15,00:15,Southworth,Vashon,Kittitas,12/12/2026
+00:05,23:51,23:50,Vashon,Fauntleroy,Kittitas,12/11/2026
+00:37,23:41,23:40,Colman,Bremerton,Chimacum,12/11/2026
 23:44,23:31,23:30,Mukilteo,Clinton,Suquamish,12/11/2026
 23:40,23:21,23:20,Fauntleroy,Southworth,Kittitas,12/11/2026
 23:33,23:11,23:10,Edmonds,Kingston,WallaWalla,12/11/2026
