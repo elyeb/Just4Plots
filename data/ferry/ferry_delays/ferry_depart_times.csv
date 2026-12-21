@@ -1,7 +1,74 @@
 Est. Arrival,Actual Depart,Scheduled Depart,Arriving,Departing,Vessel,Date
+02:45,02:11,02:10,Bainbridge,Colman,Tacoma,12/21/2026
+01:43,01:33,01:30,Southworth,Vashon,Kittitas,12/21/2026
+01:57,01:25,01:25,Colman,Bainbridge,Tacoma,12/21/2026
+01:30,01:15,01:05,Vashon,Fauntleroy,Kittitas,12/21/2026
+01:19,01:05,01:05,Clinton,Mukilteo,Suquamish,12/21/2026
+01:49,00:55,00:50,Bremerton,Colman,Chimacum,12/21/2026
+00:54,00:35,00:35,Fauntleroy,Southworth,Kittitas,12/21/2026
+00:48,00:36,00:35,Mukilteo,Clinton,Suquamish,12/21/2026
+00:26,00:16,00:15,Southworth,Vashon,Kittitas,12/21/2026
+00:18,00:05,00:05,Clinton,Mukilteo,Suquamish,12/21/2026
+00:05,23:50,23:50,Vashon,Fauntleroy,Kittitas,12/20/2026
+00:10,23:46,23:45,Kingston,Edmonds,WallaWalla,12/20/2026
+00:39,23:42,23:40,Colman,Bremerton,Chimacum,12/20/2026
+23:44,23:31,23:30,Mukilteo,Clinton,Suquamish,12/20/2026
+23:39,23:20,23:20,Fauntleroy,Southworth,Kittitas,12/20/2026
+00:14,23:41,23:15,Bainbridge,Colman,Tacoma,12/20/2026
+23:33,23:11,23:10,Edmonds,Kingston,WallaWalla,12/20/2026
+23:32,23:11,23:10,Kingston,Edmonds,Spokane,12/20/2026
+23:12,23:01,23:00,Southworth,Vashon,Kittitas,12/20/2026
+23:15,23:01,23:00,Clinton,Mukilteo,Suquamish,12/20/2026
+22:50,22:35,22:35,Vashon,Fauntleroy,Kittitas,12/20/2026
+23:33,23:03,22:30,Colman,Bainbridge,Tacoma,12/20/2026
+22:51,22:30,22:30,Edmonds,Kingston,Spokane,12/20/2026
+23:34,22:38,22:30,Bremerton,Colman,Chimacum,12/20/2026
+22:43,22:31,22:30,Mukilteo,Clinton,Suquamish,12/20/2026
+22:52,22:27,22:25,Kingston,Edmonds,WallaWalla,12/20/2026
+23:17,22:05,22:05,Anacortes,Friday Harbor,Yakima,12/20/2026
+22:20,22:06,22:05,Fauntleroy,Vashon,Kittitas,12/20/2026
+22:15,22:00,22:00,Clinton,Mukilteo,Suquamish,12/20/2026
+22:13,21:50,21:50,Kingston,Edmonds,Spokane,12/20/2026
+22:54,22:21,21:45,Bainbridge,Colman,Tacoma,12/20/2026
+22:07,21:44,21:40,Edmonds,Kingston,WallaWalla,12/20/2026
+21:49,21:33,21:30,Clinton,Mukilteo,Tokitae,12/20/2026
+21:45,21:31,21:30,Mukilteo,Clinton,Suquamish,12/20/2026
+21:38,21:24,21:15,Vashon,Fauntleroy,Kittitas,12/20/2026
+21:40,21:09,21:10,Friday Harbor,Lopez,Yakima,12/20/2026
+21:35,21:13,21:10,Edmonds,Kingston,Spokane,12/20/2026
+21:38,21:11,21:10,Port Townsend,Keystone,Salish,12/20/2026
+21:31,21:07,21:05,Kingston,Edmonds,WallaWalla,12/20/2026
+22:02,21:07,21:05,Bremerton,Colman,Kaleetan,12/20/2026
+21:17,21:03,21:00,Mukilteo,Clinton,Tokitae,12/20/2026
+22:14,21:15,21:00,Colman,Bremerton,Chimacum,12/20/2026
+21:15,21:00,21:00,Clinton,Mukilteo,Suquamish,12/20/2026
+21:59,21:27,20:55,Colman,Bainbridge,Tacoma,12/20/2026
+20:53,20:36,20:35,Clinton,Mukilteo,Tokitae,12/20/2026
+20:56,20:31,20:30,Kingston,Edmonds,Spokane,12/20/2026
+20:57,20:30,20:30,Keystone,Port Townsend,Salish,12/20/2026
+20:44,20:30,20:30,Mukilteo,Clinton,Suquamish,12/20/2026
+21:05,20:27,20:25,Friday Harbor,Orcas,Sealth,12/20/2026
+20:47,20:21,20:20,Edmonds,Kingston,WallaWalla,12/20/2026
+21:05,20:20,20:20,Anacortes,Lopez,Samish,12/20/2026
+20:55,20:42,20:20,Vashon,Southworth,Kittitas,12/20/2026
+20:57,20:15,20:15,Lopez,Anacortes,Yakima,12/20/2026
+21:09,20:36,20:10,Bainbridge,Colman,Tacoma,12/20/2026
+20:12,20:04,20:05,Orcas,Shaw,Sealth,12/20/2026
+20:19,20:05,20:05,Clinton,Mukilteo,Suquamish,12/20/2026
+20:17,20:02,20:00,Mukilteo,Clinton,Tokitae,12/20/2026
+20:23,20:09,20:00,Southworth,Vashon,Kittitas,12/20/2026
+20:52,19:58,19:55,Colman,Bremerton,Kaleetan,12/20/2026
+21:05,20:07,19:50,Bremerton,Colman,Chimacum,12/20/2026
+20:14,19:50,19:45,Edmonds,Kingston,Spokane,12/20/2026
+20:06,19:42,19:40,Kingston,Edmonds,WallaWalla,12/20/2026
+20:00,19:43,19:40,Shaw,Lopez,Sealth,12/20/2026
+20:03,19:41,19:40,Vashon,Fauntleroy,Kittitas,12/20/2026
 19:55,19:40,19:35,Clinton,Mukilteo,Tokitae,12/20/2026
 19:51,19:38,19:35,Mukilteo,Clinton,Suquamish,12/20/2026
+20:09,19:35,19:35,Lopez,Friday Harbor,Samish,12/20/2026
+19:59,19:30,19:30,Port Townsend,Keystone,Salish,12/20/2026
 19:36,19:18,19:15,Lopez,Shaw,Sealth,12/20/2026
+20:12,19:41,19:15,Colman,Bainbridge,Tacoma,12/20/2026
 19:29,19:13,19:10,Fauntleroy,Vashon,Kittitas,12/20/2026
 19:22,19:06,19:05,Mukilteo,Clinton,Tokitae,12/20/2026
 19:45,19:05,19:05,Anacortes,Lopez,Yakima,12/20/2026
