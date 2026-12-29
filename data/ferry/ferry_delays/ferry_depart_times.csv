@@ -1,10 +1,82 @@
 Est. Arrival,Actual Depart,Scheduled Depart,Arriving,Departing,Vessel,Date
+02:08,01:38,01:35,Bainbridge,Colman,Tacoma,12/29/2026
+01:18,01:04,01:05,Clinton,Mukilteo,Tokitae,12/29/2026
+01:54,00:56,00:50,Bremerton,Colman,Chimacum,12/29/2026
+00:50,00:35,00:35,Mukilteo,Clinton,Tokitae,12/29/2026
+00:19,00:05,00:05,Clinton,Mukilteo,Tokitae,12/29/2026
+00:09,23:46,23:45,Kingston,Edmonds,WallaWalla,12/28/2026
+00:46,23:51,23:40,Colman,Bremerton,Chimacum,12/28/2026
+00:05,23:32,23:30,Colman,Bainbridge,Tacoma,12/28/2026
+23:45,23:31,23:30,Mukilteo,Clinton,Tokitae,12/28/2026
+23:33,23:10,23:10,Edmonds,Kingston,WallaWalla,12/28/2026
+23:15,23:01,23:00,Clinton,Mukilteo,Tokitae,12/28/2026
+23:23,22:52,22:50,Bainbridge,Colman,Tacoma,12/28/2026
+22:45,22:31,22:30,Mukilteo,Clinton,Tokitae,12/28/2026
+22:49,22:27,22:25,Kingston,Edmonds,WallaWalla,12/28/2026
+23:43,22:30,22:25,Bremerton,Colman,Chimacum,12/28/2026
+22:37,22:06,22:05,Bainbridge,Colman,Wenatchee,12/28/2026
+23:16,22:05,22:05,Anacortes,Friday Harbor,Yakima,12/28/2026
+22:40,22:06,22:00,Colman,Bainbridge,Tacoma,12/28/2026
+22:15,22:01,22:00,Clinton,Mukilteo,Tokitae,12/28/2026
+22:03,21:41,21:40,Edmonds,Kingston,WallaWalla,12/28/2026
+21:48,21:33,21:30,Mukilteo,Clinton,Tokitae,12/28/2026
+21:58,21:22,21:20,Bainbridge,Colman,Tacoma,12/28/2026
+21:31,21:17,21:15,Vashon,Fauntleroy,Kittitas,12/28/2026
+21:27,21:16,21:15,Southworth,Vashon,Issaquah,12/28/2026
+21:39,21:12,21:10,Port Townsend,Keystone,Salish,12/28/2026
+21:41,21:10,21:10,Friday Harbor,Lopez,Yakima,12/28/2026
+21:29,21:06,21:05,Kingston,Edmonds,WallaWalla,12/28/2026
+22:03,21:07,21:05,Bremerton,Colman,Kaleetan,12/28/2026
+21:35,21:04,21:00,Colman,Bainbridge,Wenatchee,12/28/2026
+21:18,21:00,21:00,Clinton,Mukilteo,Suquamish,12/28/2026
+21:58,21:02,21:00,Colman,Bremerton,Chimacum,12/28/2026
+21:10,20:55,20:50,Vashon,Fauntleroy,Issaquah,12/28/2026
+21:01,20:36,20:35,Fauntleroy,Southworth,Kittitas,12/28/2026
+20:49,20:36,20:35,Clinton,Mukilteo,Tokitae,12/28/2026
+20:55,20:30,20:30,Keystone,Port Townsend,Salish,12/28/2026
+20:45,20:31,20:30,Mukilteo,Clinton,Suquamish,12/28/2026
+21:07,20:30,20:30,Friday Harbor,Orcas,Sealth,12/28/2026
+20:51,20:31,20:30,Kingston,Edmonds,Spokane,12/28/2026
+20:53,20:20,20:20,Colman,Bainbridge,Tacoma,12/28/2026
+20:43,20:20,20:20,Edmonds,Kingston,WallaWalla,12/28/2026
+20:44,20:30,20:20,Fauntleroy,Vashon,Issaquah,12/28/2026
+21:05,20:20,20:20,Anacortes,Lopez,Samish,12/28/2026
+20:48,20:17,20:15,Bainbridge,Colman,Wenatchee,12/28/2026
+20:25,20:15,20:15,Southworth,Vashon,Kittitas,12/28/2026
+20:57,20:16,20:15,Lopez,Anacortes,Yakima,12/28/2026
+20:17,20:10,20:10,Orcas,Shaw,Sealth,12/28/2026
+20:18,20:05,20:05,Clinton,Mukilteo,Suquamish,12/28/2026
+20:23,20:08,20:00,Vashon,Southworth,Issaquah,12/28/2026
+20:15,20:01,20:00,Mukilteo,Clinton,Tokitae,12/28/2026
+20:08,19:56,19:55,Vashon,Fauntleroy,Kittitas,12/28/2026
+20:52,19:56,19:55,Colman,Bremerton,Kaleetan,12/28/2026
+20:53,19:52,19:50,Bremerton,Colman,Chimacum,12/28/2026
+20:00,19:39,19:45,Shaw,Lopez,Sealth,12/28/2026
+20:07,19:46,19:45,Edmonds,Kingston,Spokane,12/28/2026
+20:07,19:42,19:40,Kingston,Edmonds,WallaWalla,12/28/2026
+19:52,19:40,19:40,Southworth,Vashon,Issaquah,12/28/2026
+19:50,19:36,19:35,Mukilteo,Clinton,Suquamish,12/28/2026
+20:07,19:35,19:35,Lopez,Friday Harbor,Samish,12/28/2026
+19:50,19:37,19:35,Clinton,Mukilteo,Tokitae,12/28/2026
+20:04,19:32,19:30,Bainbridge,Colman,Tacoma,12/28/2026
+19:59,19:30,19:30,Port Townsend,Keystone,Salish,12/28/2026
+19:53,19:21,19:20,Colman,Bainbridge,Wenatchee,12/28/2026
+19:43,19:20,19:20,Fauntleroy,Southworth,Kittitas,12/28/2026
+19:29,19:15,19:15,Lopez,Shaw,Sealth,12/28/2026
+19:32,19:17,19:15,Vashon,Fauntleroy,Issaquah,12/28/2026
+19:25,19:12,19:05,Clinton,Mukilteo,Suquamish,12/28/2026
+19:28,19:13,19:05,Mukilteo,Clinton,Tokitae,12/28/2026
+19:54,19:08,19:05,Anacortes,Lopez,Yakima,12/28/2026
 19:08,19:00,19:00,Shaw,Orcas,Sealth,12/28/2026
 19:13,19:00,19:00,Southworth,Vashon,Kittitas,12/28/2026
+19:24,19:01,19:00,Edmonds,Kingston,WallaWalla,12/28/2026
+19:24,19:02,19:00,Kingston,Edmonds,Spokane,12/28/2026
 19:12,18:45,18:45,Keystone,Port Townsend,Salish,12/28/2026
 19:02,18:48,18:45,Fauntleroy,Vashon,Issaquah,12/28/2026
+19:43,18:46,18:45,Bremerton,Colman,Kaleetan,12/28/2026
 19:13,18:42,18:40,Colman,Bainbridge,Tacoma,12/28/2026
 19:07,18:54,18:40,Clinton,Mukilteo,Tokitae,12/28/2026
+19:38,18:42,18:40,Colman,Bremerton,Chimacum,12/28/2026
 18:48,18:34,18:35,Mukilteo,Clinton,Tokitae,12/28/2026
 18:55,18:41,18:35,Vashon,Fauntleroy,Kittitas,12/28/2026
 19:03,18:32,18:30,Bainbridge,Colman,Wenatchee,12/28/2026
