@@ -1,4 +1,44 @@
 Est. Arrival,Actual Depart,Scheduled Depart,Arriving,Departing,Vessel,Date
+06:04,05:53,05:50,Vashon,Southworth,Kittitas,12/30/2026
+05:57,05:41,05:40,Fauntleroy,Vashon,Issaquah,12/30/2026
+05:50,05:36,05:35,Clinton,Mukilteo,Tokitae,12/30/2026
+05:58,05:36,05:35,Kingston,Edmonds,WallaWalla,12/30/2026
+05:44,05:30,05:30,Mukilteo,Clinton,Suquamish,12/30/2026
+06:04,05:32,05:30,Bainbridge,Colman,Wenatchee,12/30/2026
+05:55,05:32,05:30,Edmonds,Kingston,Spokane,12/30/2026
+05:38,05:26,05:25,Southworth,Vashon,Kittitas,12/30/2026
+05:55,05:22,05:20,Colman,Bainbridge,Tacoma,12/30/2026
+05:18,05:05,05:05,Clinton,Mukilteo,Suquamish,12/30/2026
+05:27,05:09,05:05,Mukilteo,Clinton,Tokitae,12/30/2026
+05:20,05:06,05:05,Vashon,Fauntleroy,Kittitas,12/30/2026
+05:48,04:51,04:50,Colman,Bremerton,Kaleetan,12/30/2026
+05:20,04:46,04:45,Colman,Bainbridge,Wenatchee,12/30/2026
+05:10,04:47,04:45,Edmonds,Kingston,WallaWalla,12/30/2026
+04:55,04:41,04:40,Mukilteo,Clinton,Suquamish,12/30/2026
+04:45,04:31,04:30,Fauntleroy,Vashon,Kittitas,12/30/2026
+04:22,04:10,04:10,Vashon,Southworth,Kittitas,12/30/2026
+05:12,04:05,04:05,Friday Harbor,Anacortes,Yakima,12/30/2026
+02:18,01:47,01:35,Bainbridge,Colman,Tacoma,12/30/2026
+01:19,01:05,01:05,Clinton,Mukilteo,Tokitae,12/30/2026
+01:40,01:00,00:55,Colman,Bainbridge,Tacoma,12/30/2026
+02:16,01:20,00:50,Bremerton,Colman,Chimacum,12/30/2026
+00:50,00:36,00:35,Mukilteo,Clinton,Tokitae,12/30/2026
+00:53,00:21,00:15,Bainbridge,Colman,Tacoma,12/30/2026
+00:20,00:06,00:05,Clinton,Mukilteo,Tokitae,12/30/2026
+00:10,23:47,23:45,Kingston,Edmonds,WallaWalla,12/29/2026
+00:42,23:46,23:40,Colman,Bremerton,Chimacum,12/29/2026
+23:44,23:30,23:30,Mukilteo,Clinton,Tokitae,12/29/2026
+00:04,23:32,23:30,Colman,Bainbridge,Tacoma,12/29/2026
+23:33,23:10,23:10,Edmonds,Kingston,WallaWalla,12/29/2026
+23:14,23:00,23:00,Clinton,Mukilteo,Tokitae,12/29/2026
+23:23,22:51,22:50,Bainbridge,Colman,Tacoma,12/29/2026
+22:46,22:31,22:30,Mukilteo,Clinton,Tokitae,12/29/2026
+23:23,22:27,22:25,Bremerton,Colman,Chimacum,12/29/2026
+22:50,22:26,22:25,Kingston,Edmonds,WallaWalla,12/29/2026
+22:39,22:08,22:05,Bainbridge,Colman,Wenatchee,12/29/2026
+23:15,22:04,22:05,Anacortes,Friday Harbor,Yakima,12/29/2026
+22:14,22:00,22:00,Clinton,Mukilteo,Tokitae,12/29/2026
+22:38,22:04,22:00,Colman,Bainbridge,Tacoma,12/29/2026
 22:05,21:43,21:40,Edmonds,Kingston,WallaWalla,12/29/2026
 21:46,21:31,21:30,Mukilteo,Clinton,Tokitae,12/29/2026
 21:56,21:24,21:20,Bainbridge,Colman,Tacoma,12/29/2026
